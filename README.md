@@ -46,7 +46,7 @@ I investigated and fixed nine faults:
 8. ACL applied in the wrong direction
 9. Native VLAN mismatch
 
-Full details and screenshots are in the [troubleshooting log](Network_Troubleshooting_Log_Final.docx).
+Full details and screenshots are in the [troubleshooting log](Network_Troubleshooting_Log_Completed.docx).
 
 ## Skills demonstrated
 
